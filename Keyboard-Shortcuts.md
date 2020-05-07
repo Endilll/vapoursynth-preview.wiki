@@ -2,14 +2,16 @@ At the moment, Vapoursynth Preview provides a set of non-configurable keyboard s
 
 ## Main
 
-|                                                   |                                |
-| :------------------------------------------------ | :----------------------------- |
-| <kbd>1</kbd>..<kbd>9</kbd>                        | Switch to Nth output in list   |
-| <kbd>Ctrl</kbd> + <kbd>R</kbd>                    | Reload script                  |
-| <kbd>Ctrl</kbd> + <kbd>S</kbd>                    | Save preview state             |
-| <kbd>S</kbd>                                      | Toggle outputs sync            |
-| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Save frame as                  |
-| <kbd>Alt</kbd> + <kbd>S</kbd>                     | Copy frame to clipboard        |
+|                                                     |                                   |
+| :-------------------------------------------------- | :-------------------------------- |
+| <kbd>Ctrl</kbd> + <kbd>Tab</kbd>                    | Switch to next output in list     |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> | Switch to previous output in list |
+| <kbd>1</kbd>..<kbd>9</kbd>                          | Switch to Nth output in list      |
+| <kbd>Ctrl</kbd> + <kbd>R</kbd>                      | Reload script                     |
+| <kbd>Ctrl</kbd> + <kbd>S</kbd>                      | Save preview state                |
+| <kbd>S</kbd>                                        | Toggle outputs sync               |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>   | Save frame as                     |
+| <kbd>Alt</kbd> + <kbd>S</kbd>                       | Copy frame to clipboard           |
 
 ## Playback
 
